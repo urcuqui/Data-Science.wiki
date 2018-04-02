@@ -27,6 +27,17 @@ Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes 
 
 La tarjeta madre, es la encargada de integrar el resto de elementos de hardware 
 
+Vamos a evaluar las siguientes referencias:
+
+
+MSI - X99A XPOWER GAMING TITANIUM EATX LGA2011-3
+https://www.msi.com/Motherboard/X99A-XPOWER-GAMING-TITANIUM.html
+
+Para la anterior MSI es necesario contar con procesador tipo Intel y se recomienda tener al menos un mecanismo para enfríamiento.
+
+Una opción podría ser una Intel Core i7-6850K (Broadwell-E)
+https://www.bit-tech.net/reviews/tech/intel-core-i7-6860k-broadwell-e-review/1/
+
 ### GPU
 
 Las GPU (Graphical Processing Unit) es un coprocesador dedicado de gráficos u operaciones de coma flotante, que permite ceder o aliviar las tareas del procesador central (CPU); estos dispositivos han venido tomando relavancia en la analítica de datos debido a sus capacidades en el procesamiento de númericos, especificamente, podemos encontrar en Deep Learning que permite el calculo de matrices, procesamiento de multiples tareas en paralelo (ya que se cuenta con varios cores que permiten ejecutra tareas en hilos).
