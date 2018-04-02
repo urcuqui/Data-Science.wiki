@@ -36,13 +36,14 @@ Algunas tarjetas Nvidia que se pueden encontrar son:  **GTX 1070**, **GTX 1070 T
 La memoria de la GPU es importante ya que permitirá implementar modelos más grandes y utilizar una mayor cantidad de datos para el entrenamiento, del mismo modo, la frecuencia de la memoria y la real son importantes para evaluar 
 
 A continuación, se presentan las caracteristicas de dos tarjetas. 
-
-                                  GeForce GTX 1080 Ti	NVIDIA TITAN X
-Arquitectura de GPU	          Pascal	        Pascal
-Memoria de vídeo	          11 GB GDDR5X	        12 GB G5X
-Frecuencia de la memoria	  11 Gbps	        10 Gbps
-Frecuencia acelerada real	  1582 MHz	        1531 MHz
-
+```
+|                                |  GeForce GTX 1080 Ti	|  NVIDIA TITAN X      |
+-------------------------------- | ---------------------|----------------------|
+|Arquitectura de GPU	         | Pascal	        |   Pascal             |
+|Memoria de vídeo	         | 11 GB GDDR5X	        |   12 GB G5X          |
+|Frecuencia de la memoria	 | 11 Gbps	        |   10 Gbps            |
+|Frecuencia acelerada real	 | 1582 MHz	        |   1531 MHz           |
+```
 Es  claro que por temas de costo y las caracteristicas previamente evaluadas, la GTX 1080 Ti podría ser la mejor elección.
 
  
