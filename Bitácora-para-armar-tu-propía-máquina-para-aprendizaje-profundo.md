@@ -14,7 +14,7 @@ Explorando algunas referencias, me gustaría comenzar los siguientes post de los
 
 Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes de HW necesarias son las siguientes:
 
-1. [Motherboard](###motherbnoard)
+1. [Motherboard](#Motherboard)
 2. CPU
 3. GPU
 4. RAM
@@ -23,6 +23,12 @@ Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes 
 7. Case
 
 
-### Motherbnoard
+### Motherboard
+
+
+### GPU
+
+Las GPU (Graphical Processing Unit) es un coprocesador dedicado de gráficos u operaciones de coma flotante, que permite ceder o aliviar las tareas del procesador central (CPU); estos dispositivos han venido tomando relavancia en la analítica de datos debido a sus capacidades en el procesamiento de númericos, especificamente, podemos encontrar en Deep Learning que permite el calculo de matrices, procesamiento de multiples tareas en paralelo (ya que se cuenta con varios cores que permiten ejecutra tareas en hilos).
+
 
 
