@@ -9,7 +9,7 @@ En esta bitácora abordare el tema de las configuraciones de hardware y software
 Explorando algunas referencias, me gustaría comenzar los siguientes post de los cuales haré referencia:
 * https://pcpartpicker.com
 * http://timdettmers.com/2017/04/09/which-gpu-for-deep-learning/
-* http://timdettmers.com/2017/04/09/which-gpu-for-deep-learning/
+* https://medium.com/@carlo.mazzaferro/yet-another-deep-learning-box-setup-tutorial-2ec9255c0ffd
 * https://blog.slavv.com/the-1700-great-deep-learning-box-assembly-setup-and-benchmarks-148c5ebe6415
 
 Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes de HW necesarias son las siguientes:
