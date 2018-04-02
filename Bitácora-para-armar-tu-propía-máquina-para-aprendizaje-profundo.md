@@ -14,7 +14,7 @@ Explorando algunas referencias, me gustaría comenzar los siguientes post de los
 
 Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes de HW necesarias son las siguientes:
 
-1. Motherboard
+1. [Motherboard](###motherbnoard)
 2. CPU
 3. GPU
 4. RAM
@@ -23,5 +23,6 @@ Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes 
 7. Case
 
 
+### Motherbnoard
 
 
