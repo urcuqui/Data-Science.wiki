@@ -25,10 +25,25 @@ Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes 
 
 ### Motherboard
 
+La tarjeta madre, es la encargada de integrar el resto de elementos de hardware 
 
 ### GPU
 
 Las GPU (Graphical Processing Unit) es un coprocesador dedicado de gráficos u operaciones de coma flotante, que permite ceder o aliviar las tareas del procesador central (CPU); estos dispositivos han venido tomando relavancia en la analítica de datos debido a sus capacidades en el procesamiento de númericos, especificamente, podemos encontrar en Deep Learning que permite el calculo de matrices, procesamiento de multiples tareas en paralelo (ya que se cuenta con varios cores que permiten ejecutra tareas en hilos).
 
+Algunas tarjetas Nvidia que se pueden encontrar son:  **GTX 1070**, **GTX 1070 Ti**, **GTX 1080**, **GTX 1080 Ti** y la **Titan X**. Según las referencias, la 1080 Ti es la más recomendable para temas de rendimiento y costo. Ahora, la cantiddad de tarjetas nos permitira entrenar multiples modelos en distintas GPU es más valioso que utilizar los recursos de una sola.
 
+La memoria de la GPU es importante ya que permitirá implementar modelos más grandes y utilizar una mayor cantidad de datos para el entrenamiento, del mismo modo, la frecuencia de la memoria y la real son importantes para evaluar 
+
+A continuación, se presentan las caracteristicas de dos tarjetas. 
+
+                                  GeForce GTX 1080 Ti	NVIDIA TITAN X
+Arquitectura de GPU	          Pascal	        Pascal
+Memoria de vídeo	          11 GB GDDR5X	        12 GB G5X
+Frecuencia de la memoria	  11 Gbps	        10 Gbps
+Frecuencia acelerada real	  1582 MHz	        1531 MHz
+
+Es  claro que por temas de costo y las caracteristicas previamente evaluadas, la GTX 1080 Ti podría ser la mejor elección.
+
+ 
 
