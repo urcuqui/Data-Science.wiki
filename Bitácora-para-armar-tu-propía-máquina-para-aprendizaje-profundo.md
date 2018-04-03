@@ -16,7 +16,7 @@ Teniendo en cuenta las anteriores referencias, podemos encontrar que las partes 
 
 1. [Motherboard](#Motherboard)
 2. CPU
-3. GPU
+3. [GPU] (# GPU)
 4. RAM
 5. HDD/SSD
 6. Power Supply
@@ -29,14 +29,61 @@ La tarjeta madre, es la encargada de integrar el resto de elementos de hardware
 
 Vamos a evaluar las siguientes referencias:
 
-
 MSI - X99A XPOWER GAMING TITANIUM EATX LGA2011-3
 https://www.msi.com/Motherboard/X99A-XPOWER-GAMING-TITANIUM.html
+```
+MANUFACTURER
+MSI
+PART #
+X99A XPOWER GAMING TITANIUM
+COLOR
+White / Black
+FORM FACTOR
+EATX
+CPU SOCKET
+LGA2011-3
+CHIPSET
+Intel X99
+MEMORY SLOTS
+8 x 288-pin DIMM
+MEMORY TYPE
+DDR4-2133 / 2400 / 2666 / 2800 / 2933 / 3000 / 3200 / 3333 / 3400 / 3466
+MAXIMUM SUPPORTED MEMORY
+128GB
+RAID SUPPORT
+Yes
+ONBOARD VIDEO
+No
+CROSSFIRE SUPPORT
+Yes
+SLI SUPPORT
+4-way SLI
+SATA 6 GB/S
+8
+SATA EXPRESS
+1
+U.2
+1
+ESATA 3GB/S
+1
+ONBOARD ETHERNET
+1 x 10/100/1000 Mbps
+ONBOARD USB 3.0 HEADER(S)
+Yes
+```
+Por las capacidades que permite ampliar tanto el número de GPU y memoria RAM se tomará la decisión de tomar la referencia de MSI.
 
-Para la anterior MSI es necesario contar con procesador tipo Intel y se recomienda tener al menos un mecanismo para enfríamiento.
+
+### CPU
+
+Para la anterior MSI es necesario contar con procesador tipo Intel y se recomienda tener al menos un mecanismo para enfríamiento (CPU Cooler).
+Estas son algunas opciones de CPU Cooler 
+https://pcpartpicker.com/products/cpu-cooler/
 
 Una opción podría ser una Intel Core i7-6850K (Broadwell-E)
 https://www.bit-tech.net/reviews/tech/intel-core-i7-6860k-broadwell-e-review/1/
+En el siguiente enlace podemos encontrar una lista de procesadores compatibles con el tarjeta madre.
+http://www.cpu-upgrade.com/mb-MSI/X99A_XPOWER_GAMING_TITANIUM.html
 
 ### GPU
 
