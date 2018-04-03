@@ -82,8 +82,12 @@ https://pcpartpicker.com/products/cpu-cooler/
 
 Una opción podría ser una Intel Core i7-6850K (Broadwell-E)
 https://www.bit-tech.net/reviews/tech/intel-core-i7-6860k-broadwell-e-review/1/
-En el siguiente enlace podemos encontrar una lista de procesadores compatibles con el tarjeta madre.
+En el siguiente enlace podemos encontrar una lista de procesadores compatibles con la tarjeta madre.
 http://www.cpu-upgrade.com/mb-MSI/X99A_XPOWER_GAMING_TITANIUM.html
+
+En la página pcpartpicker nos enuncia que podría presentarse unos problemas entre la motherboard y la CPU, pero según la siguiente referencia
+https://www.computershopper.com/components/reviews/msi-x99a-xpower-gaming-titanium/(page)/2#review-body
+El Broadwell-E es algo que la motherboard soporta sin problemas. 
 
 ### GPU
 
@@ -103,6 +107,10 @@ A continuación, se presentan las caracteristicas de dos tarjetas.
 |Frecuencia acelerada real	 | 1582 MHz	        |   1531 MHz           |
 ```
 Es  claro que por temas de costo y las caracteristicas previamente evaluadas, la GTX 1080 Ti podría ser la mejor elección.
-
+https://www.computershopper.com/components/reviews/nvidia-geforce-gtx-1080-ti-founders-edition#review-body
  
 
+### Decisión
+
+Finalmente se ha tomado la decisión de crear una primera versión con las siguientes características
+https://pcpartpicker.com/list/8TdTBb
