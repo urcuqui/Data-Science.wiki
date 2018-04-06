@@ -108,7 +108,24 @@ A continuación, se presentan las caracteristicas de dos tarjetas.
 ```
 Es  claro que por temas de costo y las caracteristicas previamente evaluadas, la GTX 1080 Ti podría ser la mejor elección.
 https://www.computershopper.com/components/reviews/nvidia-geforce-gtx-1080-ti-founders-edition#review-body
- 
+
+### Propuestas para elegir con valores
+1.
+```
+CPU	 	Intel - Core i7-6850K 3.6GHz 6-Core Processor	                        $439.98	SuperBiiz	
+CPU Cooler	Corsair - H100i 77.0 CFM Liquid CPU Cooler	                        $99.99	Corsair	
+Motherboard	MSI - X99A XPOWER GAMING TITANIUM EATX LGA2011-3 Motherboard	        $329.99	Amazon	 
+Memory	 	Corsair - Vengeance LED 64GB (4 x 16GB) DDR4-3200 Memory	        $829.99	Amazon	
+ 	 	Corsair - Vengeance LED 64GB (4 x 16GB) DDR4-3200 Memory	        $829.99	Amazon	 
+Storage	 	Corsair - Neutron XTi 960GB 2.5" Solid State Drive	                $389.99	Corsair	 
+Video Card	MSI - GeForce GTX 1080 Ti 11GB Founders Edition Video Card (2-Way SLI)	$1,599.89Amazon	 
+ 	 	MSI - GeForce GTX 1080 Ti 11GB Founders Edition Video Card (2-Way SLI)	$1,599.89Amazon	 
+Case	 	Corsair - Air 540 ATX Mid Tower Case	                                $129.99	Newegg
+Power Supply	Corsair - AX1500i 1500W 80+ Titanium Certified Fully-Modular ATX 
+                Power Supply	                                                        $449.99	Amazon	
+HDD	 	Seagate - Barracuda 2TB 3.5" 7200RPM Internal Hard Drive	        $59.79	OutletPc  
+```
+
 
 ### Decisión
 
