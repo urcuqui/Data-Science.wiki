@@ -125,7 +125,20 @@ Power Supply	Corsair - AX1500i 1500W 80+ Titanium Certified Fully-Modular ATX
                 Power Supply	                                                        $449.99	Amazon	
 HDD	 	Seagate - Barracuda 2TB 3.5" 7200RPM Internal Hard Drive	        $59.79	OutletPc  
 ```
-
+2.
+```
+CPU	        Intel Core i5-7500 LGA 1151 7th Gen Core Desktop Processor 	        $194.99	Amazon
+CPU Cooler	Corsair - H100i 77.0 CFM Liquid CPU Cooler	                        $99.99	Corsair
+Motherboard	Asus TUF Z270	                                                        $84.95	Amazon
+Memory	        Corsair - Vengeance LED 64GB (4 x 16GB) DDR4-3200 Memory	        $829.99	Amazon
+Storage	        Corsair - Neutron XTi 960GB 2.5" Solid State Drive	                $389.99	Corsair
+Video Card	MSI - GeForce GTX 1080 Ti 11GB Founders Edition Video Card (2-Way SLI)	$1,599.89	Amazon
+ 	        MSI - GeForce GTX 1080 Ti 11GB Founders Edition Video Card (2-Way SLI)	$1,599.89	Amazon
+Case	        Corsair - Air 540 ATX Mid Tower Case	$129.99	Newegg
+Power Supply	Corsair - AX1500i 1500W 80+ Titanium Certified Fully-Modular 
+                ATX Power Supply	                                                $449.99	Amazon
+HDD	        Seagate - Barracuda 2TB 3.5" 7200RPM Internal Hard Drive	        $59.79	OutletPc
+```
 
 ### Decisión
 
