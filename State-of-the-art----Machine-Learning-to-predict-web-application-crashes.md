@@ -28,6 +28,9 @@ Their _framework_ is composed by _Application Server Machine_ and the _Predictio
 + The _Monitoring Agent_ is focused to collect system metrics from the system, some of them are throughput, response time, workload, system load, disc usage, swap used, number
 of processes, the number of threads, free system memory, memory occupied by tomcat, the number of HTTP connections received and the number of connections to the database. All of these metrics were gotten through a modification of __Nagios__.
 
+They collect all data from several system executions, possibly under different workloads, they and _an expert_ located wherein the data set crashes have occurred (for example, which values of response time or throughput are unacceptable)
+
+
 ## References
 
 + [1] Alonso, J., Berral, J., Gavalda, R., & Torres, J. Predicting web application crashes using machine learning.
