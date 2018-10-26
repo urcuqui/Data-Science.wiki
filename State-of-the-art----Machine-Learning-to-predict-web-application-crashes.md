@@ -13,7 +13,7 @@ As I explained the work proposes a framework, specifically, it's focused to pred
 
 They took a set of predefined _measurements_ 
 
-Let $M_{1}$
+\mathcal{W}(A,f) = (T,\bar{f})
 
 
 ## References
