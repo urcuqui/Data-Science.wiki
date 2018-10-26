@@ -11,7 +11,9 @@ According to [1][2], software errors can be divided into two main categories:
 
 As I explained the work proposes a framework, specifically, it's focused to predict the time until crash for the application servers to indeterministic software faults. Moreover, due they main were to make a real-time system, they only analyzed machine learning with low computation needs.
 
-They took a set of predefined _measurements_ $M_{1}$
+They took a set of predefined _measurements_ 
+
+$M_{1}$
 
 
 ## References
