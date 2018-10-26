@@ -11,9 +11,9 @@ According to [1][2], software errors can be divided into two main categories:
 
 As I explained the work proposes a framework, specifically, it's focused to predict the time until crash for the application servers to indeterministic software faults. Moreover, due they main were to make a real-time system, they only analyzed machine learning with low computation needs.
 
-They took a set of predefined _measurements_ 
+They took a set of predefined _measurements_ M1, M2, ..., Mn of a system. These measurements are taken at different points in time: M(i,t) is the value Mi seen at time _t_. 
 
-\mathcal{W}(A,f) = (T,\bar{f})
+Some examples are: _memory, response time, number of active processes, cpu usage, requests per unit time, etc._
 
 
 ## References
