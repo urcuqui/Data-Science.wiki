@@ -30,6 +30,9 @@ of processes, the number of threads, free system memory, memory occupied by tomc
 
 They collect all data from several system executions, possibly under different workloads, they and _an expert_ located wherein the data set crashes have occurred (for example, which values of response time or throughput are unacceptable)
 
+Through the WEKA application, they used three algorithms, J48, NaiveBayes, IBk (k nearest neighbor). They used de default options.
+
+The results are shown in the form of confusion matrices, indicating how many examples of each class (red, orange, green) are classified as in each class. 
 
 ## References
 
