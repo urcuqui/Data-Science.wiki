@@ -13,8 +13,15 @@ As I explained the work proposes a framework, specifically, it's focused to pred
 
 They took a set of predefined _measurements_ M1, M2, ..., Mn of a system. These measurements are taken at different points in time: M(i,t) is the value Mi seen at time _t_. 
 
-Some examples are: _memory, response time, number of active processes, cpu usage, requests per unit time, etc._
+Some examples are: __memory, response time, number of active processes, cpu usage, requests per unit time, etc.__
 
+The relation between workload, internal state, and measurements is __complex__ that they can see them of M(i,t) as __random variables__, _i.e._, as values coming from some __(unknown) probability distribution__.
+
+They denoted with R(i,t) the expected value of M(i,t). The choice of the name R(i,t) is not neutral: we think of M(i,t) as measuring some kind _resourse_ Ri over time.
+
+_System stability hypothesis_: Assuming the workload characteristics remain constant, the system will converge to as et of values of R(i,t) depending on the workload only, after sufficiently long time _t_. In particular _lambda(i,t)=0_
+
+This paper proposes a strategy for dealing with this kind of failures: By monitoring the _speed_ at which R(i,t) varies (equivalently, monitoring the evolution of _lambda(i,t)_), we can estimate a time _Tfail_ > _t_ such that Ri,Tfail. 
 
 ## References
 
