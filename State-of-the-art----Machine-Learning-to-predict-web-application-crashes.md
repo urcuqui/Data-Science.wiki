@@ -13,7 +13,7 @@ As I explained the work proposes a framework, specifically, it's focused to pred
 
 They took a set of predefined _measurements_ 
 
-$M_{1}$
+Let $M_{1}$
 
 
 ## References
