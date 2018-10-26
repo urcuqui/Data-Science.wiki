@@ -23,6 +23,11 @@ _System stability hypothesis_: Assuming the workload characteristics remain cons
 
 This paper proposes a strategy for dealing with this kind of failures: By monitoring the _speed_ at which R(i,t) varies (equivalently, monitoring the evolution of _lambda(i,t)_), we can estimate a time _Tfail_ > _t_ such that Ri,Tfail. 
 
+Their _framework_ is composed by _Application Server Machine_ and the _Prediction Framework Machine_.
+
++ The _Monitoring Agent_ is focused to collect system metrics from the system, some of them are throughput, response time, workload, system load, disc usage, swap used, number
+of processes, the number of threads, free system memory, memory occupied by tomcat, the number of HTTP connections received and the number of connections to the database. All of these metrics were gotten through a modification of __Nagios__.
+
 ## References
 
 + [1] Alonso, J., Berral, J., Gavalda, R., & Torres, J. Predicting web application crashes using machine learning.
