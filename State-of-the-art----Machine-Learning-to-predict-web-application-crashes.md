@@ -28,6 +28,13 @@ Their _framework_ is composed by _Application Server Machine_ and the _Predictio
 + The _Monitoring Agent_ is focused to collect system metrics from the system, some of them are throughput, response time, workload, system load, disc usage, swap used, number
 of processes, the number of threads, free system memory, memory occupied by tomcat, the number of HTTP connections received and the number of connections to the database. All of these metrics were gotten through a modification of __Nagios__.
 
+They collect all data from several system executions, possibly under different workloads, using the monitoring tool. After that, they have an expert in the team in order to locate the dataset crashes. The new data set is used as input for the _Enriching Process_. 
+
+### Experimental Setup
+
+In their experiment, they have used a multi-lier-e-commerce site that simulates an online bookstore, following the standard configuration of _TCP-W benchmark_ (_Obsolete as of 4/28/05_) 
+
+
 They collect all data from several system executions, possibly under different workloads, they and _an expert_ located wherein the data set crashes have occurred (for example, which values of response time or throughput are unacceptable)
 
 Through the WEKA application, they used three algorithms, J48, NaiveBayes, IBk (k nearest neighbor). They used de default options.
