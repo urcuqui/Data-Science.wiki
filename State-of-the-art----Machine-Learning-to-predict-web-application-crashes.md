@@ -32,8 +32,15 @@ They collect all data from several system executions, possibly under different w
 
 ### Experimental Setup
 
-In their experiment, they have used a multi-lier-e-commerce site that simulates an online bookstore, following the standard configuration of _TCP-W benchmark_ (_Obsolete as of 4/28/05_) 
+In their experiment, they have used a multi-lier-e-commerce site that simulates an online bookstore, following the standard configuration of _TCP-W benchmark_ (_Obsolete as of 4/28/05_).
 
+TCP-W benchmark (http://www.tpc.org/tpcw/) is a way to run different experiments using different parameters and in a controlled environment.
+
+TCP-W allows us to make Emulated Browsers (EBs) where each client can access the website(a simulation of an online bookstore in TCP-W), these are called sessions. Each session is a sequence of logically connected requests. Between two consecutive requests from the same 
+
+To simulate a transient failure that consumes resources until their exhaustion, they modified a servlet (_TCPW_search_request_servlet_ class) of the TCP-W. This server calculates a random number between 0 and N that means how many requests use the servlet before the next memory leak is injected. 
+
+The variation of memory consumption depends on the number of clients and the frequency of servlet visits. _In average, there be a memory leak injection every N/2 requests_. TCP-W specification, this frequency depends on the workload chosen. This tool has three types of workload (browsing, shopping, and ordering). _Their experiments were conducted using shopping distribution. 
 
 They collect all data from several system executions, possibly under different workloads, they and _an expert_ located wherein the data set crashes have occurred (for example, which values of response time or throughput are unacceptable)
 
