@@ -30,7 +30,7 @@ of processes, the number of threads, free system memory, memory occupied by tomc
 
 They collect all data from several system executions, possibly under different workloads, using the monitoring tool. After that, they have an expert in the team in order to locate the dataset crashes. The new data set is used as input for the _Enriching Process_. 
 
-### Experimental Setup
+#### Experimental Setup
 
 In their experiment, they have used a multi-lier-e-commerce site that simulates an online bookstore, following the standard configuration of _TCP-W benchmark_ (_Obsolete as of 4/28/05_).
 
@@ -48,6 +48,12 @@ Through the WEKA application, they used three algorithms, J48, NaiveBayes, IBk (
 
 The results are shown in the form of confusion matrices, indicating how many examples of each class (red, orange, green) are classified as in each class. 
 
+[2] 
+
+
+
 ## References
 
 + [1] Alonso, J., Berral, J., Gavalda, R., & Torres, J. Predicting web application crashes using machine learning.
+
++ [2] 
