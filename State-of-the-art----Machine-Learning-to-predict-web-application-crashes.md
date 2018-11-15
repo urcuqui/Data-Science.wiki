@@ -56,4 +56,10 @@ The results are shown in the form of confusion matrices, indicating how many exa
 
 + [1] Alonso, J., Berral, J., Gavalda, R., & Torres, J. Predicting web application crashes using machine learning.
 
-+ [2] 
++ [2] Hock, M., Neumeister, F., Zitterbart, M., & Bless, R. (2017, October). TCP LoLa: Congestion Control for Low Latencies and High Throughput. In Local Computer Networks (LCN), 2017 IEEE 42nd Conference on (pp. 215-218). IEEE.
+
++ [3] Williams, N., Zander, S., & Armitage, G. (2006). A preliminary performance comparison of five machine learning algorithms for practical IP traffic flow classification. ACM SIGCOMM Computer Communication Review, 36(5), 5-16.
+
++ [4] Chaudhuri, A. (2017, October). Hierarchical support vector regression for QoS prediction of network traffic data. In Proceedings of the 1st International Conference on Internet of Things and Machine Learning (p. 15). ACM.
+
++ [5] Mirza, M., Sommers, J., Barford, P., & Zhu, X. (2007, June). A machine learning approach to TCP throughput prediction. In ACM SIGMETRICS Performance Evaluation Review (Vol. 35, No. 1, pp. 97-108). ACM.
