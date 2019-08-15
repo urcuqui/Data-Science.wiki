@@ -10,3 +10,6 @@ The next command displays information about the envs that we have.
 `conda info --envs`
 
 Once we have the list of envs available we can use one of them using the next command `conda activate your_env_name`
+
+On the other hand, we can deactivate the env `conda deactivate your_env_name`
+
