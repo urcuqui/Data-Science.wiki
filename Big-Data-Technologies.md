@@ -42,3 +42,17 @@ It is the way (scripts) to configure the infrastructure remotely
 + QuickSight -> Amazon
 + DataLabd -> Google
 + Data Studio -> Google
+
+## Data Pipelines
+It is the process to transform the data flows 
++ DataPipeline -> Amazon
++ DataPrep -> Google
+
+## Functions
+Making applications to answer quickly new information
++ Lambda -> Amazon
++ Cloud Functions -> Google
+
+## Visualizing and Managing of logs
++ ELK
++ Elastic Search
