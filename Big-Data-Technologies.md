@@ -38,3 +38,7 @@ It is the way (scripts) to configure the infrastructure remotely
 + Step Functions -> Amazon
 + Cloud Composer -> Google
 
+## BI and Visualization
++ QuickSight -> Amazon
++ DataLabd -> Google
++ Data Studio -> Google
