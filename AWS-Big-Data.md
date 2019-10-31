@@ -5,3 +5,5 @@
 
 The next is an example of an architecture that uses Firehose
 <img src="https://docs.aws.amazon.com/es_es/firehose/latest/dev/images/fh-flow-s3.png" />
+
+So... we are going to have the data, using firehose we will have the feed for other services
