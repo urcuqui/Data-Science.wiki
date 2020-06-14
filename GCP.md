@@ -1,0 +1,42 @@
+The next commands are based on tutorials and other sources in order to remember in the projects in the daily hacking life 🤖 
+
+gcloud config list project
+
+## Preparing your Environment
+```
+export PROJECT_ID=$(gcloud info --format='value(config.project)')
+export BUCKET=${PROJECT_ID}-ml
+```
+## Create a Cloud SQL instance
+
+This is an example of a command to create a sql instance which its name is taxi
+```
+gcloud sql instances create taxi \
+    --tier=db-n1-standard-1 --activation-policy=ALWAYS
+```
+The next command allows us to set the password of our last sql database instance
+```
+gcloud sql users set-password root --host % --instance taxi \
+ --password Passw0rd
+```
+The next two commands provide a way to manage the access of the SQL instance
+```
+export ADDRESS=$(wget -qO - http://ipecho.net/plain)/32
+
+gcloud sql instances patch taxi --authorized-networks $ADDRESS
+```
+Using a variable and our credentials we can log in the command provider
+```
+MYSQLIP=$(gcloud sql instances describe \
+taxi --format="value(ipAddresses.ipAddress)")
+```
+We can import a CSV file data into Cloud SQL using mysql
+```
+mysqlimport --local --host=$MYSQLIP --user=root --password \
+--ignore-lines=1 --fields-terminated-by=',' bts trips.csv-*
+```
+## Copy from one site to another one
+```
+gsutil cp gs://cloud-training/OCBL013/nyc_tlc_yellow_trips_2018_subset_1.csv trips.csv-1
+gsutil cp gs://cloud-training/OCBL013/nyc_tlc_yellow_trips_2018_subset_2.csv trips.csv-2
+```
