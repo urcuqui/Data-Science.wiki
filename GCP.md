@@ -1,5 +1,7 @@
 The next commands are based on tutorials and other sources in order to remember in the projects in the daily hacking life 🤖 
 
+gcloud auth list
+
 gcloud config list project
 
 ## Preparing your Environment
@@ -40,3 +42,7 @@ mysqlimport --local --host=$MYSQLIP --user=root --password \
 gsutil cp gs://cloud-training/OCBL013/nyc_tlc_yellow_trips_2018_subset_1.csv trips.csv-1
 gsutil cp gs://cloud-training/OCBL013/nyc_tlc_yellow_trips_2018_subset_2.csv trips.csv-2
 ```
+
+Part 1: Lift and Shift
+
+
