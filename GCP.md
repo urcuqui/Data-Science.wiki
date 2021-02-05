@@ -47,4 +47,7 @@ Part 1: Lift and Shift
 
 ## VM windows instances
 
+```
+gcloud compute instances get-serial-port-output instance-1
 gcloud compute reset-windows-password [instance] --zone us-central1-a --user [username]
+```
