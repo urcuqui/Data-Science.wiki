@@ -45,4 +45,6 @@ gsutil cp gs://cloud-training/OCBL013/nyc_tlc_yellow_trips_2018_subset_2.csv tri
 
 Part 1: Lift and Shift
 
+## VM windows instances
 
+gcloud compute reset-windows-password [instance] --zone us-central1-a --user [username]
