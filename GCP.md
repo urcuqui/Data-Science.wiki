@@ -62,7 +62,7 @@ interactive gcloud
 sudo apt-get install google-cloud-sdk
 gcloud beta interactive
 ```
-## KGP
+## GKE
 ```
 gcloud config set compute/zone us-central1-a
 gcloud container clusters create [CLUSTER-NAME]
@@ -74,4 +74,12 @@ gcloud container clusters get-credentials [CLUSTER-NAME]
 Deploying an example
 ```
 kubectl create deployment hello-server --image=gcr.io/google-samples/hello-app:1.0
+```
+Allowing an app to receive external requests 
+```
+kubectl expose deployment hello-server --type=LoadBalancer --port 8080
+```
+Deleting a cluster solution
+```
+gcloud container clusters delete [CLUSTER-NAME]
 ```
