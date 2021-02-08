@@ -51,3 +51,14 @@ Part 1: Lift and Shift
 gcloud compute instances get-serial-port-output instance-1
 gcloud compute reset-windows-password [instance] --zone us-central1-a --user [username]
 ```
+## Getting information from the properties and settings
+
+```
+gcloud config list --all
+gcloud components list 
+```
+interactive gcloud
+```
+sudo apt-get install google-cloud-sdk
+gcloud beta interactive
+```
