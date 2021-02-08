@@ -97,5 +97,27 @@ Deleting a cluster solution
 ```
 gcloud container clusters delete [CLUSTER-NAME]
 ```
-
-
+## Firewall rules
+Making a firewall rule for the network-lb-tag to allowing requests from external devices
+```
+gcloud compute firewall-rules create www-firewall-network-lb \
+    --target-tags network-lb-tag --allow tcp:80
+```
+## Balancers
+```
+gcloud compute addresses create network-lb-ip-1 \
+ --region us-central1
+```
+```
+gcloud compute http-health-checks create basic-check
+```
+```
+gcloud compute target-pools create www-pool \
+    --region us-central1 --http-health-check basic-check
+```
+Adding the instances to the pool
+```
+gcloud compute target-pools add-instances www-pool \
+    --instances www1,www2,www3 \
+    --instances-zone us-central1-b
+```
