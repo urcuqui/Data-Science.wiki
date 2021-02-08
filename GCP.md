@@ -62,3 +62,16 @@ interactive gcloud
 sudo apt-get install google-cloud-sdk
 gcloud beta interactive
 ```
+## KGP
+```
+gcloud config set compute/zone us-central1-a
+gcloud container clusters create [CLUSTER-NAME]
+```
+Setting credentials 
+```
+gcloud container clusters get-credentials [CLUSTER-NAME]
+```
+Deploying an example
+```
+kubectl create deployment hello-server --image=gcr.io/google-samples/hello-app:1.0
+```
