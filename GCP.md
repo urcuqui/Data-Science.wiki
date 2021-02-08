@@ -51,6 +51,20 @@ Part 1: Lift and Shift
 gcloud compute instances get-serial-port-output instance-1
 gcloud compute reset-windows-password [instance] --zone us-central1-a --user [username]
 ```
+## VM debian instances
+```
+gcloud compute instances create www1 \
+  --image-family debian-9 \
+  --image-project debian-cloud \
+  --zone us-central1-a \
+  --tags network-lb-tag \
+  --metadata startup-script="#! /bin/bash
+    sudo apt-get update
+    sudo apt-get install apache2 -y
+    sudo service apache2 restart
+    echo '<!doctype html><html><body><h1>www1</h1></body></html>' | tee /var/www/html/index.html"
+```
+
 ## Getting information from the properties and settings
 
 ```
@@ -83,3 +97,5 @@ Deleting a cluster solution
 ```
 gcloud container clusters delete [CLUSTER-NAME]
 ```
+
+
