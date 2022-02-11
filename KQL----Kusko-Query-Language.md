@@ -138,3 +138,57 @@ Perl
         and CounterValue > 0 
 | take 5
 ```
+
+## Count
+
+Returns the number of rows in the input dataset
+
+```
+Perf
+| count
+```
+
+// we can also use with other filters
+
+```
+Perf
+| where TimeGenerated >= ago(1h)
+  and CounterName == "Bytes Received/sec"
+  and CounterValue > 0
+| count
+```
+
+## Summarize
+
+This operator allows us to count the number of rows column using the count()
+
+```
+Perf
+| summarize count() by CounterName
+```
+
+// We can rename the output column for count
+
+```
+Perf
+| summarize PerfCount=count()
+            by ObjectName, CounterName
+```
+
+// With Summarize, we can use other aggregation functions
+
+```
+Perf
+| where CounterName == "% Free Space"
+| summarize NumberOfEntries=count(),
+  AverageFreeSpace = avg(CounterValue)
+  by CounterName
+```
+
+// Bin allows us to summarize into logical groups, like days
+
+```
+Perf
+| summarize NumberOfEntries=count()
+            by bin(TimeGenerated, 1d)
+```
