@@ -6,10 +6,10 @@
  + search in (table1, table2) "value"
 
 within a table, you can search a specific column for an exact value
-``
+```
 Perf
 | search CounterName=="Available MBytes"
-``
+````
 
 Can also search for the value anywhere in the text in the specific column
 ``
