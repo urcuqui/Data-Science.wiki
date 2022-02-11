@@ -1,19 +1,27 @@
-# Kusto (KQL)
+# Operators
 
-Some operators are
 *Search*
 + search -> will search all columns in a table for the value
  + search kind=case_sensitive
  + search in (table1, table2) "value"
- + within a table, you can search a specific column for an exact value}
+
+within a table, you can search a specific column for an exact value
+``
 Perf
 | search CounterName=="Available MBytes"
-+ Can also search for the value anywhere in the text in the specific column
+``
+
+Can also search for the value anywhere in the text in the specific column
+``
 Perf
 | search CounterName:"MBytes"
-This searched for a coilumn whose value exactly matched the word Memory
+``
+
+This searched for a column whose value exactly matched the word Memory
+``
 Perf
 | search "Memory"
+``
 
 Can also search across all columns using wildcards
 ``
