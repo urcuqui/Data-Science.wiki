@@ -1,6 +1,6 @@
 # Operators
 
-*Search*
+## Search
 + search -> will search all columns in a table for the value
  + search kind=case_sensitive
  + search in (table1, table2) "value"
@@ -53,7 +53,7 @@ Perf
 | search "Free*bytes" and ("C:" or "D:")
 ``
 
-*Where*
+## Where
 
 This limits the result set. 
 ``
@@ -118,4 +118,23 @@ Perf
 ``
 Perf
 | where InstanceName matches regex "[A-Z]:"
+``
+
+## Take
+
+It is used to grab a random number of rows from the input data
+
+``
+Perf
+| take 10
+``
+
+// Take can be combined with other language operates
+
+``
+Perl
+| where TimeGenerated >= ago(1h)
+        and CounterName == "Bytes Received/sec"
+        and CounterValue > 0 
+| take 5
 ``
