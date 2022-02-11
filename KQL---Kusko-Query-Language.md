@@ -52,3 +52,70 @@ Searches can be combined logically
 Perf
 | search "Free*bytes" and ("C:" or "D:")
 ``
+
+*Where*
+
+This limits the result set. 
+``
+Perf
+| where TimeGenerated >=ago(1h)
+``
+
+Ago says "start right now, then go back in time N quantity
+
+// Can build up the where by adding to it logically
+
+``
+Perf
+| where TimeGenerated >= ago(1h)
+	and CounterName == "Bytes Received/sec"
+``
+
+// OR logic is allowed to!
+
+``
+Perf
+| where TimeGenerated >= ago(1h)
+	and (CounterName == "Bytes Received/sec"
+	or
+	CounterName == "% Processor Time"
+	)
+``
+
+// Stackable where operators
+
+``
+Perf
+| where TimeGenerated >= ago(1h)
+| where (CounterName ==  "Bytes Received/sec"
+	or
+	CounterName ==  "% Processor Time"
+	)
+| where CounterValue > 0
+``
+
+// We can simulate search using where
+
+``
+Perf
+| where * has "Bytes"
+``
+
+// we can search for positional matches
+
+``
+Perf
+| where * hassuffix "Bytes" // At the end
+``
+
+``
+Perf 
+| where * contains "Bytes" // contains and has behave the same
+``
+
+// where supports regex as well
+
+``
+Perf
+| where InstanceName matches regex "[A-Z]:"
+``
