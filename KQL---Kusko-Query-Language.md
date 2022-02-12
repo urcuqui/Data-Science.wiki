@@ -345,3 +345,33 @@ Event
           RenderedDescription
 | evaluate autocluster(sizeWeight)
 ```
+
+## diffpatterns
+
+It takes a dataset and splits it into two halves based on two values in a species column. It then returns the most common set of attributes,
+showing how many were associated with the first value (A) and how many for the second value (B)
+
+```
+Event
+| where TimeGenerated >= ago(5d)
+| project Source, Computer,EventLevelName
+| evaluate diffpatterns(EventLevelName, "Error", "Warning", "~", 0.07)
+```
+
+## reduce
+
+Reduce is used to determine patterns in string data. It has a threshold that should be in the range of 0 to 1. Characters is basically a list of characters that should be ignored as "word breakers". 
+
+```
+Perf
+| where TimeGenerated >= ago(12h)
+| project Computer
+| reduce by Computer
+```
+
+```
+Perf
+| where TimeGenerated >= ago(12h)
+| project Computer
+| reduce by Computer with threshold = 0.6
+```
