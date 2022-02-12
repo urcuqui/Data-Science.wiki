@@ -283,7 +283,7 @@ Perf
  
 # Datasets
 
-+ let
++ let -> it has many uses. First, it can be used to represent a constant value
 + join
 + union
 + datatable
@@ -291,3 +291,22 @@ Perf
 + toscalar
 + row_cumsum
 + materialize
+
+## let
+
+let can hold a function
+
+```
+let dateDiffInDays = (date1: datetime, date2: datetime = datetime(2018-01-01), { (date1 - date2 / 1d)});
+print dateDiffInDays(now(), todatetime("2018-05-01"))
+```
+
+## Time Series
++ range
++ make-series
++ series_stats
++ series_outliers
++ series_fir
++ series_iir
++ series_fit_line
++ series_fit_2lines
