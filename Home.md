@@ -1,1 +1,1 @@
-Welcome to the Artificial-Intelligence wiki!
+Welcome to the Data Science wiki!
