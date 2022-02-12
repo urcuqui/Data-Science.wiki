@@ -301,7 +301,7 @@ let dateDiffInDays = (date1: datetime, date2: datetime = datetime(2018-01-01), {
 print dateDiffInDays(now(), todatetime("2018-05-01"))
 ```
 
-## Time Series
+# Time Series
 + range
 + make-series
 + series_stats
@@ -310,3 +310,38 @@ print dateDiffInDays(now(), todatetime("2018-05-01"))
 + series_iir
 + series_fit_line
 + series_fit_2lines
+
+# Machine Learning
++ basket
++ autocluster
++ diffpatterns
++ reduce
+
+## basket
+
+basket analysis is a for recommendation engines. threshold and other hyperparameters can be used
+
+```
+Perf
+| where TimeGenerated >= ago(1d)
+| project Computer,
+          OBjectName,
+          CounterName
+| evaluate basket()
+```
+
+## autocluster
+
+it has a hyperparameter siezeWeight that has a range of 0-1 with 0.5 being default
+
+```
+let sizeWeight = 0.3;
+Event
+| where TimeGenerated >= ago(10d)
+| project Source,
+          EventLog,
+          Computer,
+          EventLevelName,
+          RenderedDescription
+| evaluate autocluster(sizeWeight)
+```
