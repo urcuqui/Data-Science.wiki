@@ -192,3 +192,102 @@ Perf
 | summarize NumberOfEntries=count()
             by bin(TimeGenerated, 1d)
 ```
+
+## Extend
+
+It creates a calculated column and adds to the result set
+
+```
+Perf
+| where CounterName == "Free Megabytes"
+| extend FreeGB = CounterValue /1000
+```
+
+Can extend multiple columns at the same time
+
+```
+Perf
+| where CounterName == "Free Megabytes"
+| extend FreeGB = CounterValue  / 1000,
+         FreeKB = CounterValue * 1000
+```
+
+Can also use with strcat to create new string columns
+
+```
+Perf
+| where TimeGenerated >= ago(10m)
+| extend ObjectCounter = strcat(ObjectName, " - ", CounterName)
+```
+
+## Project
+
+Project allows us to select a subset of columns
+
+```
+Perl
+| project ObjectName,
+  CounterName,
+  InstanceName
+```
+
+There is a variant called project-away. It will project all except the columns listed
+
+```
+Perf
+| where TimeGenerated > ago(1h)
+| project-away TenantId,
+               SourceSystem,
+               CounterPath,
+               MG
+```
+
+## Distinct
+
+Returns a list of de-duplicated values for columns from the input dataset
+
+```
+Perf
+| distinct ObjectName, CounterName
+```
+
+## Top
+
+Top returns the first N rows of the dataset when the dataset is sorted by the "by" clause
+
+```
+Perf
+| top 20 by TimeGenerated desc
+```
+# Scalar Operators
++ print -> it is a debugging tool
++ now -> returns the current date/time in UTC
++ ago
++ sort
++ extract
++ parse
++ datetime
++ Timespan Arithmetic
++ startof
++ endof
++ between
++ todynamic
++ format_datetime / format_timespan
++ datetime_part
++ case 
++ iif
++ isempty / isnull
++ split
++ String Operatos
++ strcat
+ 
+# Datasets
+
++ let
++ join
++ union
++ datatable
++ prev / next
++ toscalar
++ row_cumsum
++ materialize
