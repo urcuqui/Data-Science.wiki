@@ -280,6 +280,41 @@ Perf
 + split
 + String Operatos
 + strcat
+
+
+## sort
+
+Sort will sort the output of a query
+
+```
+Perf
+| where TimeGenerated > ago(15m)
+| where CounterGame == "Avg. Disk sec/Read"
+        and InstanceName == "C:"
+| project Computer,
+          TimeGenerated,
+          ObjectName,
+          CounterName, 
+          InstanceName, 
+          CounterValue
+| sort by Computer, TimeGenerated
+```
+
+Sorting with ascending 
+```
+Perf
+| where TimeGenerated > ago(15m)
+| where CounterGame == "Avg. Disk sec/Read"
+        and InstanceName == "C:"
+| project Computer,
+          TimeGenerated,
+          ObjectName,
+          CounterName, 
+          InstanceName, 
+          CounterValue
+| sort by Computer asc, TimeGenerated asc
+```
+
  
 # Datasets
 
