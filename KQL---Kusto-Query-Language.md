@@ -315,7 +315,46 @@ Perf
 | sort by Computer asc, TimeGenerated asc
 ```
 
- 
+I can use `order by` and get the same result as `sort`
+
+```
+Perf
+| where TimeGenerated > ago(15m)
+| where CounterGame == "Avg. Disk sec/Read"
+        and InstanceName == "C:"
+| project Computer,
+          TimeGenerated,
+          ObjectName,
+          CounterName, 
+          InstanceName, 
+          CounterValue
+| order by Computer asc, TimeGenerated asc
+```
+
+## extract
+
+This operator gets the characters in a string based on the application of a regular expression placed inside the parenthesis
+
+```
+Perf
+| where ObjectName == "LogicalDisk"
+  and InstanceName matches regex "[A-Z]":
+```
+
+```
+Perf
+| where ObjectName == "LogicalDisk"
+  and InstanceName matches regex "[A-Z]:"
+| project Computer,
+          CounterName,
+          extract("[A-Z]:", 0, InstanceName)
+```
+
+## Parse
+
+This operator extracts apart from a string and the result will be a new column as a result
+
+
 # Datasets
 
 + let -> it has many uses. First, it can be used to represent a constant value
