@@ -268,9 +268,9 @@ Perf
 + parse
 + datetime
 + Timespan Arithmetic
-+ startof
-+ endof
-+ between
++ startof -> the start of a date 
++ endof -> the end of a date
++ between -> it is used to get a range of values
 + todynamic
 + format_datetime / format_timespan
 + datetime_part
@@ -354,6 +354,102 @@ Perf
 
 This operator extracts apart from a string and the result will be a new column as a result
 
+```
+Event
+| where RenderedDescription startswith "Event code:"
+| parse RenderedDescription with "Event code:" myEventCode
+                                 "Event message:" myEventMessage
+                                 "Event time:" myEventTime
+                                 "Event time (UTC):" myEventTimeUTC
+                                 "Event ID:" myEventID
+                                 "Event sequence:" myEventSequence
+                                 "Event occurrence:" *
+| project myEventCode, myEventTime, myEventTimeUTC, myEventID, myEventSequence
+```
+## datetime and timespan
+
+// Determine how long a counter was generated
+
+```
+Perf 
+| where CounterName =="Avg. Disk sec/Read"
+| where CounterValue > 0 
+| take 100
+| extend HowLongAgo( now() - TimeGenerated)
+| project Computer,
+          CounterName,
+          CounterValue,
+          TimeGenerated,
+          HowLongAgo,
+```
+
+// Time since a specific date (i.e. start of the year)
+
+```
+Perf 
+| where CounterName =="Avg. Disk sec/Read"
+| where CounterValue > 0 
+| take 100
+| extend HowLongAgo( now() - TimeGenerated),
+         TimeSinceStartOverOfYear = (TimeGenerated - datetime(2018-01-01 )
+| project Computer,
+          CounterName,
+          CounterValue,
+          TimeGenerated,
+          HowLongAgo,
+```
+
+```
+Perf 
+| where CounterName =="Avg. Disk sec/Read"
+| where CounterValue > 0 
+| take 100
+| extend HowLongAgo( now() - TimeGenerated),
+         TimeSinceStartOverOfYear = (TimeGenerated - datetime(2018-01-01 )
+| extend TimeSinceStartOverOfYearInHours = (TimeSinceStartOverOfYear / 1h)
+| project Computer,
+          CounterName,
+          CounterValue,
+          TimeGenerated,
+          HowLongAgo,
+          TimeSinceStartOverOfYear,
+          TimeSinceStartOverOfYearInHours
+```
+
+// Get the amount of time used
+
+```
+Usage
+| extend Duration = (EndTime - StartTime)
+| project Computer,
+          StartTime, 
+          EndtTime,
+          Duration,
+```
+
+## between
+
+It is used to get a range of values.
+
+```
+Perf
+| where CounterName == "% Free Space"
+| where CounterValue between (70.0 .. 100.0)
+```
+
+// it can also be used with dates
+
+Perf
+| where CounterName == "% Free Space"
+| where TimeGenerated between (datetime(2018-04-01) .. datetime(2018-04-03))
+```
+
+## todynamic
+
+It takes json stored in a string and lets you can address its individual values
+
+```
+```
 
 # Datasets
 
