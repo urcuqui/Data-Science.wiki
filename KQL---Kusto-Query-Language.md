@@ -438,6 +438,7 @@ Perf
 
 // it can also be used with dates
 
+```
 Perf
 | where CounterName == "% Free Space"
 | where TimeGenerated between (datetime(2018-04-01) .. datetime(2018-04-03))
@@ -487,7 +488,7 @@ Perf
 
 ## datetime_part
 
-This command extracts part of a date time.
+This command extracts part of a date-time.
 
 ```
 Perf 
@@ -575,7 +576,7 @@ Perf
 
 makeset - creates an array of json objects by flattening a hierarchy
 
-makelist - similar to makeset, but duplicates are not removed
+makelist - It is like makeset, but duplicates are not removed
 
 ## mvexpand 
 
