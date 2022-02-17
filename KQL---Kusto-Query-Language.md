@@ -641,13 +641,47 @@ this takes a snapshot of a query in memory as a variable
 
 # Time Series
 + range
-+ make-series
++ make-series -> takes a series of values and converts them to an array of values within a column
 + series_stats
 + series_outliers
 + series_fir
 + series_iir
 + series_fit_line
 + series_fit_2lines
+
+## range
+
+it produces a table in steps using the boundaries indicated, incrementing by the value in the step parameter
+
+```
+range myNumbers from 1 to 8 step 1 
+```
+
+```
+range LastWeek from ago(7d) to now() step 1d
+```
+
+```
+range LastWeek from ago(7d) to now() step 1d
+```
+
+## make-series
+
+```
+Perf
+| where TimeGenerated > ago(3d)
+| where CounterName == "Available MBytes"
+| make-series avg(CounterValue)  default =0
+              on TimeGenerated in range(ago(3d), now(), 1h) by Computer
+```
+
+## series_stats
+
+takes a dynamic series of values and produces a list of all the statistical
+
+## series_outliers
+
+calculate the outliers into an array
 
 # Machine Learning
 + basket
@@ -658,6 +692,7 @@ this takes a snapshot of a query in memory as a variable
 ## basket
 
 basket analysis is a for recommendation engines. threshold and other hyperparameters can be used
+
 
 ```
 Perf
