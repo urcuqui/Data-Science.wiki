@@ -446,9 +446,15 @@ Perf
 
 ## todynamic
 
-It takes json stored in a string and lets you can address its individual values
+It takes json stored in a string and lets you address its individual values
 
 ```
+| SecurityAlert
+| ExtPros=todynamic(ExtendedProperties)
+| project AlertName
+          TimeGenerated,
+          ExtProps["Alert Start Time (UTC)"],
+          ExtProps["Source"], // these are the elements from the Json string (ExtendedProperties) values in alertname    
 ```
 
 # Datasets
