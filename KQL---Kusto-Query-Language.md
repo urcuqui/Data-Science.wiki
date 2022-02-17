@@ -567,10 +567,10 @@ Perf
 + dcountif
 + countif
 + pivot
-+ top-nested 
++ top-nested -> it does nested measurements
 + max / min
 + sum / sumif
-+ any
++ any - > it is a random row generator. 
 
 ## makeset and makelist
 
@@ -587,7 +587,7 @@ it takes a dynamic value (like a set or list) and converts it back into individu
 + let -> it has many uses. First, it can be used to represent a constant value
 + join
 + union
-+ datatable
++ datatable -> this generates a datable
 + prev / next
 + toscalar
 + row_cumsum
@@ -601,6 +601,43 @@ let can hold a function
 let dateDiffInDays = (date1: datetime, date2: datetime = datetime(2018-01-01), { (date1 - date2 / 1d)});
 print dateDiffInDays(now(), todatetime("2018-05-01"))
 ```
+## join
+
+```
+Perf
+| where TimeGenerated >= ago(30d)
+| take 1000
+| join (alert) on $left.Computer == right.Computer
+```
+
+// joins supports many types: fullouter, inner, innerunique, leftanti, leftantisemi, leftouter, leftsemi, rightanti, rightantisemi, rightouter, rightsemi
+the default in innerunique join
+
+```
+Perf
+| where CounterName == "% Processor Time"
+| project Computer,
+          CounterName,
+          CounterValue,
+          PerfTime = TimeGenerated
+| join kind = fullouter
+             ( Alert
+               | project Computer
+                         AltertName,
+                         AltertDescription,
+                         AlertTime= TimeGenerated
+               | where AlertName == "High CPU Alert"
+              )
+         on Computer
+```
+
+## prev and next commands
+
+serialize is necessary to get prev and next to work 
+
+## materialize 
+
+this takes a snapshot of a query in memory as a variable 
 
 # Time Series
 + range
