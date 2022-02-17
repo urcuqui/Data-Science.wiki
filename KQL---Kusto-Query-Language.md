@@ -278,9 +278,8 @@ Perf
 + iif
 + isempty / isnull
 + split
-+ String Operatos
++ String Operators
 + strcat
-
 
 ## sort
 
@@ -556,6 +555,31 @@ Perf
           myObjectInstance,
           myCounterName
 ```
+
+# Advanced Aggregations
+
++ arg_max / arg_min
++ makeset / makelist
++ mvexpand
++ percentiles
++ dcount -> distinct values
++ dcountif
++ countif
++ pivot
++ top-nested 
++ max / min
++ sum / sumif
++ any
+
+## makeset and makelist
+
+makeset - creates an array of json objects by flattening a hierarchy
+
+makelist - similar to makeset, but duplicates are not removed
+
+## mvexpand 
+
+it takes a dynamic value (like a set or list) and converts it back into individual rows
 
 # Datasets
 
