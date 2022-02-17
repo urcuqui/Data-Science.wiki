@@ -517,6 +517,46 @@ Perf
           FreeState
 ```
 
+## case
+
+It is used to create labels based on values
+
+```
+Perf 
+| where CounterName == "% Free Space"
+| extend FreeLevel = case( CounterValue < 10, "Critical",
+                           CounterValue < 30, "Danger",
+                           CounterValue < 50, "Look at it",
+                           "You´re OK!")
+| project Computer,
+          CounterName,
+          CounterValue,
+          FreeLevel  
+```
+
+## isempty and isnull
+
+In KQL, strings can be empty, and numeric fields can be null. To handle these situations, we can use isempty and isnull
+
+## split
+
+Use split to break a string into an array based on a delimiter 
+
+```
+Perf 
+| take 100
+| extend CounterPathArray = split(CounterPath, "\\")
+| extend myComputer = CounterPathArray[2],
+         myObjectInstance = CounterPathArray[3],
+         myCounterName = CounterPathArray[4]
+| project Computer,
+          ObjectName
+          CounterName,
+          myComputer,
+          myObjectInstance,
+          myCounterName
+```
+
 # Datasets
 
 + let -> it has many uses. First, it can be used to represent a constant value
