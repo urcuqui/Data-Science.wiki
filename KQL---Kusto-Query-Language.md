@@ -748,3 +748,8 @@ Perf
 | project Computer
 | reduce by Computer with threshold = 0.6
 ```
+
+# Exporting Data
+
++ we can export CSV file using an option on Microsoft Azure Log Analytics interface 
++ Another way to use the data is through PowerBI, we can do this thing using the option of export and the advanced editor from Bussiness Intelligence platform
