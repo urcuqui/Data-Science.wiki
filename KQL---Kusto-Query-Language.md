@@ -457,6 +457,66 @@ It takes json stored in a string and lets you address its individual values
           ExtProps["Source"], // these are the elements from the Json string (ExtendedProperties) values in alertname    
 ```
 
+// We can also use column renaming to give them decent column names
+
+```
+| SecurityAlert
+| ExtPros=todynamic(ExtendedProperties)
+| project AlertName
+          TimeGenerated,
+          AlertStartTime = ExtProps["Alert Start Time (UTC)"],
+          Source = ExtProps["Source"], // these are the elements from the Json string (ExtendedProperties) values in alertname    
+          ActionTaken = ExtProps.ActionTaken
+```
+
+// multilevel notation is supported, such as ExtProps.Level1.Level2
+
+## format_datetime
+
+It allows us to return specific date formats
+
+```
+Perf 
+| take 100
+| project CounterName
+          CounterValue,
+          TimeGenerated,
+          format_datetime(TimeGenerated, "y-M-d"),
+          format_datetime(TimeGenerated, "yyyy-MM-dd"),
+          format_datetime(TimeGenerated, "MM-dd-yyyy"),
+```
+
+## datetime_part
+
+This command extracts part of a date time.
+
+```
+Perf 
+| take 100
+| project CounterName
+          CounterValue,
+          TimeGenerated,
+          year = datetime_part("year", TimeGenerated),
+          quarter = datetime_part("quarter", TimeGenerated),
+          month = datetime_part("month", TimeGenerated),
+```
+
+## iif
+
+iif is a mini if/then/else
+
+```
+Perf 
+| where CounterName == "%Free Space"
+| extend FreeState = iif(CounterValue < 50,
+                     "You might want to look at this",
+                      "You're OK!")
+| project Computer,
+          ComputerName,
+          CounterValue
+          FreeState
+```
+
 # Datasets
 
 + let -> it has many uses. First, it can be used to represent a constant value
