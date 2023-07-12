@@ -25,6 +25,8 @@ Translate the next blow to Spanish:
 Text: "hello!"
 ```
 
+A tip when designing prompts is to avoid saying what not to do but say what to do instead. 
+
 # References
 
 + https://learnprompting.org/
