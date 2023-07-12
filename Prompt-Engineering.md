@@ -17,7 +17,13 @@ Instructions are placed at the begging of the prompt, and it is also recommended
 
 The Elavis Saravia framework and the CRISPE framework are two popular prompt frameworks that can be used to improve the results of your prompts. By following these frameworks, you can ensure that your prompts are clear, informative, and effective.
 
+```
+### Instruction ###
 
+Translate the next blow to Spanish:
+
+Text: "hello!"
+```
 
 # References
 
