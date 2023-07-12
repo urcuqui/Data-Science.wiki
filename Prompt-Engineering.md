@@ -32,3 +32,4 @@ A tip when designing prompts is to avoid saying what not to do but say what to d
 + https://learnprompting.org/
 + https://guide.flowgpt.com/
 + https://github.com/dair-ai/Prompt-Engineering-Guide
++ https://platform.openai.com/examples
